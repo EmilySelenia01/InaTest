@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.1.1" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.2.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\institutoApp.Common\institutoApp.Common.csproj" />
+    <ProjectReference Include="..\institutoApp.DTOs\institutoApp.DTOs.csproj" />
+    <ProjectReference Include="..\institutoApp.Entities\institutoApp.Entities.csproj" />
+    <ProjectReference Include="..\institutoApp.Repository\institutoApp.Repository.csproj" />
+  </ItemGroup>
+
+</Project>

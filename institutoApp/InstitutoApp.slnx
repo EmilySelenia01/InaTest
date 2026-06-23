@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="institutoApp.Common/institutoApp.Common.csproj" />
+  <Project Path="institutoApp.Data/institutoApp.Data.csproj" />
+  <Project Path="institutoApp.DTOs/institutoApp.DTOs.csproj" />
+  <Project Path="institutoApp.Entities/institutoApp.Entities.csproj" />
+  <Project Path="institutoApp.Repository/institutoApp.Repository.csproj" />
+  <Project Path="institutoApp.Service/institutoApp.Service.csproj" />
+  <Project Path="InstitutoApp/institutoApp.csproj" />
+</Solution>
